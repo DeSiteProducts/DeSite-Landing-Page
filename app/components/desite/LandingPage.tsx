@@ -1,4 +1,5 @@
 import { navItems } from "../../lib/desiteData";
+import ChristmasSaleBanner from "./ChristmasSaleBanner";
 import { ContactSection } from "./ContactSection";
 import { Footer } from "./Footer";
 import { HeroSection } from "./HeroSection";
@@ -12,6 +13,7 @@ export function LandingPage({
 }) {
   return (
     <>
+      <ChristmasSaleBanner />
       <header className="desite-header">
         <div className="desite-container nav-shell">
 
